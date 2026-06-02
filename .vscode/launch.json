@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swiftPlayground}",
+            "name": "Debug swiftPlayground",
+            "target": "swiftPlayground",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug swiftPlayground"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swiftPlayground}",
+            "name": "Release swiftPlayground",
+            "target": "swiftPlayground",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release swiftPlayground"
+        }
+    ]
+}
