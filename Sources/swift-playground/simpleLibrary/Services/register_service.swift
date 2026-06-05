@@ -1,13 +1,11 @@
 import Foundation
 
-func registerUser() -> Bool {
-
-    if isJSONValid(filename: "users") {
-        print("users.json is exist")
-
+func registerUser() {
+    let targetFile = "/Sources/swift-playground/simpleLibrary/Data/users.json"
+    if checkFileExists(relativePath: targetFile) {
+        print("Data ditemukan")
     } else {
-        print("users.json is not exist")
+        print("Data tidak ditemukan")
     }
 
-    return true
 }
